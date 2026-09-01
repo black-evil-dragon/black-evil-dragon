@@ -13,11 +13,11 @@
 
 ## 🚀 About Me
 
-I'm a passionate **Full Stack Developer** with over 2 years of hands-on experience in web development. I love creating efficient, scalable solutions and contributing to innovative projects that make a difference.
+I'm a passionate **Full Stack Developer** with over 3 years of hands-on experience in web development. I love creating efficient, scalable solutions and contributing to innovative projects that make a difference.
 
 ```javascript
 const blackEvilDragon = {
-    experience: "2+ years in Full Stack Development",
+    experience: "3+ years in Full Stack Development",
     currentlyLearning: ["Advanced React Patterns", "System Architecture", "DevOps"],
     passion: "Building end-to-end solutions from infrastructure to UI",
     motto: "Love coding since 2018",
