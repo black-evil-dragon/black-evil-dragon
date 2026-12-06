@@ -1,92 +1,86 @@
-# Hi there, I'm @black-evil-dragon 👋
+# Привет, я Семён 👋
 
-<div align="">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Full+Stack+Developer;Over+2+Years+of+Experience;Always+Learning+New+Tech;Building+Amazing+Projects" alt="Typing SVG" />
+**Frontend / Fullstack-разработчик** · React, TypeScript, Vue 3 · 3+ года коммерческого опыта
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Frontend+%2F+Fullstack+Developer;React+%C2%B7+TypeScript+%C2%B7+Vue+3;3%2B+years+of+commercial+experience;Open+to+new+opportunities" alt="Typing SVG" />
 </div>
 
-<div align="">
-  
+<div align="center">
+
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fblack-evil-dragon&label=Profile%20Views&countColor=%2336BCF7&style=flat)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fblack-evil-dragon)
 [![GitHub followers](https://img.shields.io/github/followers/black-evil-dragon?label=Followers&style=social)](https://github.com/black-evil-dragon?tab=followers)
 
 </div>
 
-## 🚀 About Me
+## 🚀 О себе
 
-I'm a passionate **Full Stack Developer** with over 3 years of hands-on experience in web development. I love creating efficient, scalable solutions and contributing to innovative projects that make a difference.
+Пишу интерфейсы и связываю их с бэкендом: от вёрстки и состояния до интеграций с платёжными системами и внешними API. Последние 3+ года работал в продуктовой разработке — сначала как fullstack, затем как frontend во внутреннем UI-ките.
 
-```javascript
-const blackEvilDragon = {
-    experience: "3+ years in Full Stack Development",
-    currentlyLearning: ["Advanced React Patterns", "System Architecture", "DevOps"],
-    passion: "Building end-to-end solutions from infrastructure to UI",
-    motto: "Love coding since 2018",
-    status: "Looking for exciting opportunities in IT"
+- **Сделал продукт быстрее:** переписал конфиги Gulp, добавил минификацию, tree-shaking и сжатие ассетов — сборка ускорилась на 30–40%, бандл полегчал на 20–25%.
+- **Интеграции, а не только UI:** подключал эквайринг (Сбер, Т-Банк, Альфа-Банк, ЮKassa, Paykeeper) и системы учёта (1С, МойСклад), обрабатывал подтверждение платежей и синхронизацию заказов и остатков.
+- **Работа в команде по-настоящему:** Git/GitLab, код-ревью, Jira, Figma, задачи по тикетам — от обсуждения требований до релиза.
+
+```typescript
+const semen = {
+  role: "Frontend / Fullstack Developer",
+  stack: ["React", "TypeScript", "Vue 3", "Next.js", "Django"],
+  focus: ["качество типов", "производительность", "интеграции с API"],
+  openTo: "Junior / Junior+ · удалёнка, гибрид, переезд",
 };
-
-while (alive) {
-    love(code);
-    build(awesomeProjects);
-}
 ```
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Стек
 
-### Frontend
+**Frontend**
+
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Vue 3](https://img.shields.io/badge/-Vue%203-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SASS](https://img.shields.io/badge/-SASS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Redux](https://img.shields.io/badge/-Redux%20%2F%20RTK%20Query-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Pinia](https://img.shields.io/badge/-Pinia-FFD859?style=flat-square&logo=pinia&logoColor=black)
+![SCSS](https://img.shields.io/badge/-SCSS%20%2F%20CSS%20Modules-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Backend
+**Backend**
+
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Django](https://img.shields.io/badge/-Django%20%2F%20DRF-092E20?style=flat-square&logo=django&logoColor=white)
+![REST API](https://img.shields.io/badge/-REST%20API-005571?style=flat-square&logo=swagger&logoColor=white)
 
-### Tools & Technologies
+**Инструменты**
+
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/-GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Webpack](https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
-![Gulp](https://img.shields.io/badge/-Gulp-CF4647?style=flat-square&logo=gulp&logoColor=white)
+![Jest](https://img.shields.io/badge/-Jest%20%2F%20Vitest-C21325?style=flat-square&logo=jest&logoColor=white)
+![ESLint](https://img.shields.io/badge/-ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-<!-- ## 📊 GitHub Stats
+## 🎯 Чем могу быть полезен
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=black-evil-dragon&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=black-evil-dragon&layout=compact&theme=tokyonight"/>
-</div>
+- **Новые фичи и рефакторинг** на React или Vue: типизация состояния и пропсов, перевод компонентов на Composition API, чистка легаси без изменения поведения.
+- **Производительность фронтенда:** lazy loading, code splitting, WebP, оптимизация сборки и веса бандла.
+- **Интеграция с бэкендом:** REST API, обработка ошибок и состояний загрузки, согласование контрактов с бэкенд-командой.
+- **Доступность и качество:** устраняю замечания линтера по a11y и вёрстке, убираю дублирование стилей, довожу правила до нуля срабатываний.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=black-evil-dragon&theme=tokyonight" alt="GitHub Streak" />
-</div> -->
+## 📖 Сейчас
 
-## 🎯 What I'm Currently Doing
+- 💼 Открыт к позициям **Junior / Junior+ Frontend/Backend или Fullstack** — удалёнка, гибрид, готов к переезду (СПб, Москва, Калининград и др.).
+- 🌱 Углубляюсь в архитектуру фронтенда, тестирование и CI/CD.
 
-- 🔭 Working on exciting personal projects and expanding my portfolio
-- 🌱 Deep-diving into advanced Full Stack patterns and best practices
-- 💼 Seeking opportunities to contribute to innovative tech teams
-- 📖 Continuous learning and skill improvement
-- > 🎓 Completed exams [`ЕГЭ`]: **Math 74**, **Russian 85**, **Computer Science 93** 🎉
-
-## 🚀 My Development Philosophy
-
-> "I'm drawn to Full Stack development because it allows me to see the complete picture - from designing infrastructure to creating intuitive user interfaces. There's something deeply satisfying about watching an idea transform into a fully functional solution that works seamlessly from start to finish."
-
-### What Drives Me:
-- **End-to-End Ownership**: Building complete solutions from backend logic to frontend experience
-- **Optimization Focus**: Creating efficient, scalable applications
-- **Continuous Learning**: Staying updated with latest technologies and best practices
-- **Problem Solving**: Tackling complex challenges with elegant solutions
-
-## 🔗 Connect With Me
+## 🔗 Контакты
 
 <div align="center">
 
-[![VK](https://img.shields.io/badge/-VK-4C75A3?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/blackevildragon)
 [![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/blackevil_dragon)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:blackevildragon@mail.ru)
+[![VK](https://img.shields.io/badge/-VK-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/blackevildragon)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/black-evil-dragon)
 
 </div>
@@ -94,5 +88,5 @@ while (alive) {
 ---
 
 <div align="center">
-  <i>"Building the future, one line of code at a time"</i> ✨
+  <i>Открыт к интересным задачам и быстрому выходу на проект</i>
 </div>
