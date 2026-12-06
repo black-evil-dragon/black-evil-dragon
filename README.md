@@ -22,7 +22,7 @@
 - **Работа в команде по-настоящему:** Git/GitLab, код-ревью, Jira, Figma, задачи по тикетам — от обсуждения требований до релиза.
 
 ```typescript
-const SemyonGolgan = {
+const semyon = {
   role: "Frontend / Fullstack Developer",
   stack: ["React", "TypeScript", "Vue 3", "Next.js", "Django"],
   focus: ["качество типов", "производительность", "интеграции с API"],
